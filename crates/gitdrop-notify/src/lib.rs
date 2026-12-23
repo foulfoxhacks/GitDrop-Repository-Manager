@@ -11,7 +11,7 @@ pub mod automation;
 
 use gitdrop_core::store::{DeliveryRecord, EventRecord};
 use gitdrop_security::{mask_url, redact};
-use hmac::{Hmac, Mac};
+use hmac::{Hmac, KeyInit, Mac};
 use serde::{Deserialize, Serialize};
 use sha2::Sha256;
 use std::collections::{HashSet, VecDeque};
