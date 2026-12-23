@@ -43,6 +43,19 @@ e672115c00d9f2cb7471ff8084620b8ce1bbf36e273179ac600fbd68e16b5ea7  GitDrop_0.1.0_
 
 All jobs passed: Rust (ubuntu-latest), Rust (windows-latest), Frontend, Webhook relay, Dependency policy (cargo-deny), and Secret scan (gitleaks). The DCO and dependency-review jobs only run on pull requests.
 
+## Release v0.1.0
+
+- Tag `v0.1.0` pushed. The Release workflow passed: Windows installer, Linux x64 CLI, macOS arm64 CLI, and publish.
+- Published at https://github.com/foulfoxhacks/GitDrop-Repository-Manager/releases/tag/v0.1.0 with these assets:
+  - `GitDrop_0.1.0_x64-setup.exe`
+  - `GitDrop_0.1.0_x64_en-US.msi`
+  - `gitdrop-cli-windows-x64.exe`
+  - `gitdrop-cli-linux-x64`
+  - `gitdrop-cli-macos-arm64`
+  - `gitdrop-sbom.spdx.json`
+  - `SHA256SUMS.txt`
+- Checked after download: the installer matches `SHA256SUMS.txt`, and `gh attestation verify` exits 0.
+
 ## Repository protections applied
 
 - Secret scanning and push protection: enabled
