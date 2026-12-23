@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GitDrop — Explore. Develop. Automate. Publish.</title>
+  <meta name="description" content="GitDrop is a free, open-source desktop app that turns any project folder into a GitHub repository in one step, with a repository-aware file explorer, CI/CD dashboard, notifications and automation." />
+  <link rel="icon" href="/favicon.svg" />
+  <meta property="og:title" content="GitDrop by FoulFoxHacks" />
+  <meta property="og:description" content="Explore. Develop. Automate. Publish." />
+  <meta name="color-scheme" content="dark light" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="/"><img src="/logo.svg" alt="" width="28" height="28" /> GitDrop</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#security">Security</a>
+      <a href="#download">Download</a>
+      <a href="https://github.com/foulfoxhacks/GitDrop-Repository-Manager" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="/logo.svg" alt="GitDrop logo" width="96" height="96" />
+      <h1>Explore. Develop.<br />Automate. Publish.</h1>
+      <p class="lead">Drop a project folder into GitDrop and it becomes a GitHub repository — with a sensible <code>.gitignore</code>, secret scanning, Git LFS for big files and a verified push. Then keep working in one place: files, changes, history, pull requests, CI runs, releases and notifications.</p>
+      <div class="cta">
+        <a class="btn primary" href="#download">Download for Windows</a>
+        <a class="btn" href="https://github.com/foulfoxhacks/GitDrop-Repository-Manager" rel="noopener">View source</a>
+      </div>
+      <p class="fine">Free and open source under the Apache License 2.0 · No telemetry</p>
+    </section>
+
+    <section id="features" class="grid">
+      <article><h3>One-click publish</h3><p>Detects Rust, Node, Python, Tauri, Unity, VRChat and Resonite projects, proposes exclusions, scans for secrets and pushes to a new or existing GitHub repository — idempotently, never with force.</p></article>
+      <article><h3>Repository-aware explorer</h3><p>Browse, search, preview and edit files with Git status on every row. Drag and drop, multi-select, recycle-bin deletes and Unity <code>.meta</code> handling.</p></article>
+      <article><h3>Changes &amp; history</h3><p>Stage, diff, commit, stash, branch, merge and resolve conflicts with clear previews. Destructive actions always ask first.</p></article>
+      <article><h3>CI/CD &amp; releases</h3><p>Watch GitHub Actions runs, read failing log lines, re-run jobs, dispatch workflows and draft releases from your commit history.</p></article>
+      <article><h3>Notifications</h3><p>Send events to Discord, Telegram, HMAC-signed webhooks or your desktop, with retries, de-duplication and redaction.</p></article>
+      <article><h3>Automation</h3><p>Build workflows from conditions, actions, delays, approvals and notifications. Imported workflows start disabled and untrusted.</p></article>
+    </section>
+
+    <section id="security" class="panel">
+      <h2>Built to be trustworthy</h2>
+      <ul>
+        <li>Tokens and webhook secrets live in your operating system's credential vault.</li>
+        <li>Commits and publishes are scanned for private keys, API tokens and webhook URLs.</li>
+        <li>No force-push, no history rewriting, no silent discards.</li>
+        <li>Repository scripts never run until you explicitly trust a workspace.</li>
+        <li>Release artifacts ship with SHA-256 checksums, an SBOM and GitHub build provenance.</li>
+      </ul>
+      <p>Found a vulnerability? Please report it privately via <a href="https://github.com/foulfoxhacks/GitDrop-Repository-Manager/security/advisories/new" rel="noopener">GitHub security advisories</a>.</p>
+    </section>
+
+    <section id="download" class="panel">
+      <h2>Download</h2>
+      <p>Get the latest Windows installer (<code>.exe</code> or <code>.msi</code>) and the cross-platform <code>gitdrop</code> CLI from GitHub Releases.</p>
+      <a class="btn primary" href="https://github.com/foulfoxhacks/GitDrop-Repository-Manager/releases/latest" rel="noopener">Latest release</a>
+      <p class="fine">Binaries are currently <strong>not code-signed</strong>, so Windows SmartScreen may warn on first launch. Verify downloads with <code>SHA256SUMS.txt</code> or <code>gh attestation verify &lt;file&gt; --repo foulfoxhacks/GitDrop-Repository-Manager</code>. Requires Git; Git LFS is optional.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 FoulFoxHacks · <a href="https://github.com/foulfoxhacks/GitDrop-Repository-Manager/blob/main/LICENSE" rel="noopener">Apache-2.0</a> · <a href="https://github.com/foulfoxhacks/GitDrop-Repository-Manager/blob/main/PRIVACY.md" rel="noopener">Privacy</a> · <a href="https://github.com/foulfoxhacks/GitDrop-Repository-Manager/blob/main/TRADEMARKS.md" rel="noopener">Trademarks</a></p>
+    <p class="fine">GitHub is a trademark of GitHub, Inc. GitDrop is not affiliated with or endorsed by GitHub.</p>
+  </footer>
+</body>
+</html>

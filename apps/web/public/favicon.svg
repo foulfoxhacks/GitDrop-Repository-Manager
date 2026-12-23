@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- SPDX-License-Identifier: Apache-2.0 — GitDrop logo. "GitDrop" is a trademark of FoulFoxHacks; see TRADEMARKS.md -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#232838"/>
+      <stop offset="1" stop-color="#14171F"/>
+    </linearGradient>
+    <linearGradient id="drop" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#B3A6FA"/>
+      <stop offset="1" stop-color="#7563D1"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="32" width="960" height="960" rx="216" fill="url(#bg)"/>
+  <rect x="32" y="32" width="960" height="960" rx="216" fill="none" stroke="#3A4052" stroke-width="8"/>
+  <path d="M512 150 C 512 150 250 450 250 620 C 250 770 368 884 512 884 C 656 884 774 770 774 620 C 774 450 512 150 512 150 Z" fill="url(#drop)"/>
+  <g fill="none" stroke="#101319" stroke-width="44" stroke-linecap="round">
+    <path d="M440 470 V 760"/>
+    <path d="M440 600 C 440 540 590 560 590 480"/>
+  </g>
+  <g fill="#101319">
+    <circle cx="440" cy="760" r="46"/>
+    <circle cx="440" cy="455" r="46"/>
+    <circle cx="590" cy="455" r="46"/>
+  </g>
+  <g fill="#F0F1F6">
+    <circle cx="440" cy="760" r="20"/>
+    <circle cx="440" cy="455" r="20"/>
+    <circle cx="590" cy="455" r="20"/>
+  </g>
+</svg>

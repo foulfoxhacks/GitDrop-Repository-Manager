@@ -1,0 +1,24 @@
+[package]
+name = "gitdrop-core"
+description = "GitDrop core library"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+base64 = "0.23.1"
+gitdrop-security = { version = "0.1.0", path = "../gitdrop-security" }
+regex = "1.13.2"
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+thiserror = "2.0.21"
+trash = "5.4.2"
+uuid = { version = "1.30.0", features = ["v4"] }
+
+[dev-dependencies]
+tempfile = "3.27.0"

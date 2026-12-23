@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: Apache-2.0
+title = "GitDrop gitleaks config"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Test fixtures that intentionally contain fake secrets"
+paths = [
+  '''crates/gitdrop-security/src/lib\.rs''',
+  '''crates/gitdrop-git/tests/.*''',
+  '''crates/gitdrop-app/src/publish\.rs''',
+  '''crates/gitdrop-notify/src/lib\.rs''',
+  '''crates/gitdrop-notify/tests/.*''',
+  '''workers/webhook-relay/test/.*''',
+  '''package-lock\.json''',
+  '''Cargo\.lock''',
+]

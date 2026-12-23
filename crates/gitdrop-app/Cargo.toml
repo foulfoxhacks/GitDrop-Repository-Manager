@@ -1,0 +1,25 @@
+[package]
+name = "gitdrop-app"
+description = "GitDrop shared application services (publish flow, accounts, events)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+gitdrop-core = { version = "0.1.0", path = "../gitdrop-core" }
+gitdrop-git = { version = "0.1.0", path = "../gitdrop-git" }
+gitdrop-github = { version = "0.1.0", path = "../gitdrop-github" }
+gitdrop-notify = { version = "0.1.0", path = "../gitdrop-notify" }
+gitdrop-security = { version = "0.1.0", path = "../gitdrop-security" }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tokio = { version = "1.53.4", features = ["time", "process", "io-util", "sync", "rt"] }
+uuid = "1.20.0"
+
+[dev-dependencies]
+tempfile = "3.27.0"
+tokio = { version = "1.53.4", features = ["macros", "rt-multi-thread"] }

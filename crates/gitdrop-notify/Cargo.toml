@@ -1,0 +1,26 @@
+[package]
+name = "gitdrop-notify"
+description = "GitDrop notify library"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+gitdrop-core = { version = "0.1.0", path = "../gitdrop-core" }
+gitdrop-security = { version = "0.1.0", path = "../gitdrop-security" }
+hmac = "0.12.1"
+reqwest = { version = "0.13.5", default-features = false, features = ["json", "form", "native-tls", "http2", "charset"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+sha2 = "0.10.9"
+thiserror = "2.0.21"
+tokio = { version = "1.55.0", features = ["time"] }
+uuid = { version = "1.30.0", features = ["v4"] }
+
+[dev-dependencies]
+tokio = { version = "1.55.0", features = ["macros", "rt-multi-thread"] }
+wiremock = "0.6.5"

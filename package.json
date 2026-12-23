@@ -1,0 +1,14 @@
+{
+  "name": "gitdrop-workspace",
+  "private": true,
+  "license": "Apache-2.0",
+  "workspaces": ["apps/desktop", "apps/web"],
+  "scripts": {
+    "dev": "npm run dev -w apps/desktop",
+    "build": "npm run build -w apps/desktop && npm run build -w apps/web",
+    "lint": "npm run lint -w apps/desktop",
+    "typecheck": "npm run typecheck -w apps/desktop",
+    "test": "npm run test -w apps/desktop",
+    "tauri": "npm run tauri -w apps/desktop --"
+  }
+}

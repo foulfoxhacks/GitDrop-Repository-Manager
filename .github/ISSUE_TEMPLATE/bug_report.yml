@@ -1,0 +1,19 @@
+name: Bug report
+description: Something in GitDrop doesn't work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Security issues:** please do not file them here — use [private vulnerability reporting](../security/advisories/new)."
+  - type: input
+    id: version
+    attributes: { label: GitDrop version, placeholder: "0.1.0" }
+    validations: { required: true }
+  - type: input
+    id: os
+    attributes: { label: Operating system, placeholder: "Windows 11 24H2" }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What happened?, description: Steps to reproduce, expected and actual behaviour. Remove tokens and private paths. }
+    validations: { required: true }

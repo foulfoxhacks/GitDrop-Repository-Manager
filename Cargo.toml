@@ -1,0 +1,28 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/gitdrop-core",
+  "crates/gitdrop-security",
+  "crates/gitdrop-git",
+  "crates/gitdrop-github",
+  "crates/gitdrop-notify",
+  "crates/gitdrop-app",
+  "crates/gitdrop-cli",
+  "apps/desktop/src-tauri",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+authors = ["FoulFoxHacks"]
+repository = "https://github.com/foulfoxhacks/GitDrop-Repository-Manager"
+homepage = "https://tools.foulfoxhacks.dev/gitdrop"
+rust-version = "1.80"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
+opt-level = "s"
+panic = "abort"
